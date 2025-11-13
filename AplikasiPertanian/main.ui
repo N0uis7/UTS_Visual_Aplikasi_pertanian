@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Main</class>
+ <widget class="QMainWindow" name="Main">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Main</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuMenu_Utama">
+    <property name="title">
+     <string>Menu Utama</string>
+    </property>
+    <addaction name="actionPengguna"/>
+    <addaction name="actionLahan"/>
+    <addaction name="actionpanen"/>
+    <addaction name="actiontanaman"/>
+    <addaction name="actionstok"/>
+   </widget>
+   <addaction name="menuMenu_Utama"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionPengguna">
+   <property name="text">
+    <string>Pengguna</string>
+   </property>
+  </action>
+  <action name="actionLahan">
+   <property name="text">
+    <string>Lahan</string>
+   </property>
+  </action>
+  <action name="actionstok">
+   <property name="text">
+    <string>stok</string>
+   </property>
+  </action>
+  <action name="actiontanaman">
+   <property name="text">
+    <string>tanaman</string>
+   </property>
+  </action>
+  <action name="actionpanen">
+   <property name="text">
+    <string>panen</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

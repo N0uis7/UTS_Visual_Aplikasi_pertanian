@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>699</width>
+    <height>528</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="QWidget" name="formLayoutWidget">
+   <property name="geometry">
+    <rect>
+     <x>60</x>
+     <y>40</y>
+     <width>571</width>
+     <height>451</height>
+    </rect>
+   </property>
+   <layout class="QFormLayout" name="formLayout">
+    <item row="0" column="0">
+     <widget class="QLabel" name="label">
+      <property name="text">
+       <string>ID Panen</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="0">
+     <widget class="QLabel" name="label_5">
+      <property name="text">
+       <string>ID Lahan</string>
+      </property>
+     </widget>
+    </item>
+    <item row="2" column="0">
+     <widget class="QLabel" name="label_4">
+      <property name="text">
+       <string>ID Tanaman</string>
+      </property>
+     </widget>
+    </item>
+    <item row="3" column="0">
+     <widget class="QLabel" name="label_3">
+      <property name="text">
+       <string>Tanggal Panen</string>
+      </property>
+     </widget>
+    </item>
+    <item row="4" column="0">
+     <widget class="QLabel" name="label_2">
+      <property name="text">
+       <string>Berat Panen</string>
+      </property>
+     </widget>
+    </item>
+    <item row="5" column="0">
+     <widget class="QLabel" name="label_6">
+      <property name="text">
+       <string>Kualitas</string>
+      </property>
+     </widget>
+    </item>
+    <item row="0" column="1">
+     <widget class="QLineEdit" name="EditIDPanen"/>
+    </item>
+    <item row="1" column="1">
+     <widget class="QComboBox" name="comboLahan"/>
+    </item>
+    <item row="2" column="1">
+     <widget class="QComboBox" name="comboIDTanaman"/>
+    </item>
+    <item row="3" column="1">
+     <widget class="QDateEdit" name="EditTanggalPanen"/>
+    </item>
+    <item row="4" column="1">
+     <widget class="QLineEdit" name="EditBeratPanen"/>
+    </item>
+    <item row="5" column="1">
+     <widget class="QComboBox" name="comboKualitas">
+      <item>
+       <property name="text">
+        <string>Bagus</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Rusak</string>
+       </property>
+      </item>
+     </widget>
+    </item>
+    <item row="6" column="1">
+     <widget class="QPushButton" name="BtnSimpan">
+      <property name="text">
+       <string>Simpah</string>
+      </property>
+     </widget>
+    </item>
+    <item row="7" column="1">
+     <widget class="QPushButton" name="BtnUbah">
+      <property name="text">
+       <string>Ubah</string>
+      </property>
+     </widget>
+    </item>
+    <item row="8" column="1">
+     <widget class="QPushButton" name="BtnHapus">
+      <property name="text">
+       <string>Hapus</string>
+      </property>
+     </widget>
+    </item>
+    <item row="9" column="1">
+     <widget class="QTableWidget" name="tablePanen">
+      <row/>
+      <row/>
+      <row/>
+      <column>
+       <property name="text">
+        <string>ID Panen</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>ID Lahan</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>ID Tanaman</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Tanggal Panen</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Berat Panen</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Kualitas</string>
+       </property>
+      </column>
+      <item row="0" column="0">
+       <property name="text">
+        <string/>
+       </property>
+      </item>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
